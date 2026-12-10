@@ -239,6 +239,16 @@ footer .wm { font-size: 24px; }
 .pf-page figcaption { display: flex; justify-content: space-between; gap: 16px; color: var(--concrete); }
 .pf-page img { width: 100%; height: auto; border: 1px solid var(--line-dark); }
 body.guide-open { overflow: hidden; }
+.pf-about { width: 100%; max-width: 1240px; border: 1px solid var(--line-dark); padding: clamp(20px, 3vw, 36px); }
+.pf-about-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; border-bottom: 1px solid var(--line-dark); padding-bottom: 16px; margin-bottom: 8px; }
+.pf-about-head p { margin: 0; color: var(--concrete); }
+.pf-tools { list-style: none; margin: 0; padding: 0; }
+.pf-tools li { display: grid; grid-template-columns: minmax(120px, 180px) minmax(0, 1fr); gap: 20px; padding: 14px 0; border-bottom: 1px solid var(--line-dark); align-items: baseline; }
+.pf-tools li .mono { color: var(--bone); }
+.pf-tools li span:last-child { color: var(--chrome); font-size: 15px; line-height: 1.6; }
+.pf-about-note { margin: 18px 0 0; color: var(--acid); font-size: 15px; }
+@media (max-width: 600px) { .pf-tools li { grid-template-columns: minmax(0, 1fr); gap: 4px; } }
+
 [hidden] { display: none !important; }
 
 /* footer */
@@ -627,30 +637,40 @@ footer a:hover { color: var(--bone); }
   <div class="guide-panel">
     <div class="guide-bar">
       <div>
-        <p class="mono guide-eyebrow">HOLLOW HOUR — 17 pages</p>
+        <p class="mono guide-eyebrow">HOLLOW HOUR — 18 pages</p>
         <h2 class="display guide-title" id="guide-title">Brand Guide</h2>
       </div>
       <button type="button" class="guide-close mono" data-close-guide aria-label="Close brand guide">Close ✕</button>
     </div>
     <div class="guide-scroll" tabindex="0">
       <div class="pf-pages">
-      <figure class="pf-page" style="max-width:1600px"><figcaption class="mono"><span>01 / 17</span><span>Cover</span></figcaption><img src="pf/p01.jpg" alt="Portfolio page 1: Cover" loading="lazy"></figure>
-      <figure class="pf-page" style="max-width:960px"><figcaption class="mono"><span>02 / 17</span><span>Logo</span></figcaption><img src="pf/p02.jpg" alt="Portfolio page 2: Logo" loading="lazy"></figure>
-      <figure class="pf-page" style="max-width:1440px"><figcaption class="mono"><span>03 / 17</span><span>Type &amp; Color</span></figcaption><img src="pf/p03.jpg" alt="Portfolio page 3: Type &amp; Color" loading="lazy"></figure>
-      <figure class="pf-page" style="max-width:1440px"><figcaption class="mono"><span>04 / 17</span><span>Casting</span></figcaption><img src="pf/p04.jpg" alt="Portfolio page 4: Casting" loading="lazy"></figure>
-      <figure class="pf-page" style="max-width:1440px"><figcaption class="mono"><span>05 / 17</span><span>Product</span></figcaption><img src="pf/p05.jpg" alt="Portfolio page 5: Product" loading="lazy"></figure>
-      <figure class="pf-page" style="max-width:1440px"><figcaption class="mono"><span>06 / 17</span><span>Campaign — Model 01 × Slit</span></figcaption><img src="pf/p06.jpg?v=2" alt="Portfolio page 6: Campaign — Model 01 × Slit" loading="lazy"></figure>
-      <figure class="pf-page" style="max-width:1440px"><figcaption class="mono"><span>07 / 17</span><span>Campaign — Model 02 × Echo</span></figcaption><img src="pf/p07.jpg?v=3" alt="Portfolio page 7: Campaign — Model 02 × Echo" loading="lazy"></figure>
-      <figure class="pf-page" style="max-width:1440px"><figcaption class="mono"><span>08 / 17</span><span>Campaign — Pair</span></figcaption><img src="pf/p08.jpg?v=3" alt="Portfolio page 8: Campaign — Pair" loading="lazy"></figure>
-      <figure class="pf-page" style="max-width:860px"><figcaption class="mono"><span>09 / 17</span><span>Detail Page — No.05 Slit</span></figcaption><img src="pf/p09.jpg?v=2" alt="Portfolio page 9: Detail Page — No.05 Slit" loading="lazy"></figure>
-      <figure class="pf-page" style="max-width:860px"><figcaption class="mono"><span>10 / 17</span><span>Detail Page — No.06 Echo</span></figcaption><img src="pf/p10.jpg?v=3" alt="Portfolio page 10: Detail Page — No.06 Echo" loading="lazy"></figure>
-      <figure class="pf-page" style="max-width:1600px"><figcaption class="mono"><span>11 / 17</span><span>Main Banner — PC</span></figcaption><img src="pf/p11.jpg?v=2" alt="Portfolio page 11: Main Banner — PC" loading="lazy"></figure>
-      <figure class="pf-page" style="max-width:750px"><figcaption class="mono"><span>12 / 17</span><span>Main Banner — Mobile</span></figcaption><img src="pf/p12.jpg?v=2" alt="Portfolio page 12: Main Banner — Mobile" loading="lazy"></figure>
-      <figure class="pf-page" style="max-width:1080px"><figcaption class="mono"><span>13 / 17</span><span>SNS 01 — Teaser</span></figcaption><img src="pf/p13.jpg" alt="Portfolio page 13: SNS 01 — Teaser" loading="lazy"></figure>
-      <figure class="pf-page" style="max-width:1080px"><figcaption class="mono"><span>14 / 17</span><span>SNS 02 — Detail</span></figcaption><img src="pf/p14.jpg" alt="Portfolio page 14: SNS 02 — Detail" loading="lazy"></figure>
-      <figure class="pf-page" style="max-width:1080px"><figcaption class="mono"><span>15 / 17</span><span>SNS 03 — Model</span></figcaption><img src="pf/p15.jpg?v=2" alt="Portfolio page 15: SNS 03 — Model" loading="lazy"></figure>
-      <figure class="pf-page" style="max-width:1080px"><figcaption class="mono"><span>16 / 17</span><span>SNS 04 — Pair</span></figcaption><img src="pf/p16.jpg?v=2" alt="Portfolio page 16: SNS 04 — Pair" loading="lazy"></figure>
-      <figure class="pf-page" style="max-width:1600px"><figcaption class="mono"><span>17 / 17</span><span>AI Workflow</span></figcaption><img src="pf/p17.jpg?v=2" alt="Portfolio page 17: AI Workflow" loading="lazy"></figure>
+      <section class="pf-about" aria-labelledby="pf-about-title">
+        <div class="pf-about-head"><h3 class="mono" id="pf-about-title" style="margin:0">About this project</h3><p>가상 아이웨어 브랜드 · 촬영 없이 AI로 완성 · Concept &amp; Design 이상아</p></div>
+        <ul class="pf-tools">
+          <li><span class="mono">Claude</span><span>브랜드 콘셉트·로고·타이포·컬러, 이미지 수정·보정, 상세페이지·배너·SNS, 브랜드 사이트 제작</span></li>
+          <li><span class="mono">Gemini</span><span>오리지널 모델 2명 캐스팅, 아이웨어 2종 제품컷, 캠페인 스틸 17컷 생성</span></li>
+          <li><span class="mono">Google Flow</span><span>캠페인 스틸을 시작 프레임으로 영상 클립 생성 → 15초 캠페인 필름</span></li>
+        </ul>
+        <p class="pf-about-note">툴은 생성을 맡고, 기획·프롬프트 설계·검수·수정은 직접 했습니다.</p>
+      </section>
+      <figure class="pf-page" style="max-width:1600px"><figcaption class="mono"><span>01 / 18</span><span>Cover</span></figcaption><img src="pf/p01.jpg" alt="Portfolio page 1: Cover" loading="lazy"></figure>
+      <figure class="pf-page" style="max-width:960px"><figcaption class="mono"><span>02 / 18</span><span>Logo</span></figcaption><img src="pf/p02.jpg" alt="Portfolio page 2: Logo" loading="lazy"></figure>
+      <figure class="pf-page" style="max-width:1440px"><figcaption class="mono"><span>03 / 18</span><span>Type &amp; Color</span></figcaption><img src="pf/p03.jpg" alt="Portfolio page 3: Type &amp; Color" loading="lazy"></figure>
+      <figure class="pf-page" style="max-width:1440px"><figcaption class="mono"><span>04 / 18</span><span>Casting</span></figcaption><img src="pf/p04.jpg" alt="Portfolio page 4: Casting" loading="lazy"></figure>
+      <figure class="pf-page" style="max-width:1440px"><figcaption class="mono"><span>05 / 18</span><span>Product</span></figcaption><img src="pf/p05.jpg" alt="Portfolio page 5: Product" loading="lazy"></figure>
+      <figure class="pf-page" style="max-width:1440px"><figcaption class="mono"><span>06 / 18</span><span>Campaign — Model 01 × Slit</span></figcaption><img src="pf/p06.jpg?v=2" alt="Portfolio page 6: Campaign — Model 01 × Slit" loading="lazy"></figure>
+      <figure class="pf-page" style="max-width:1440px"><figcaption class="mono"><span>07 / 18</span><span>Campaign — Model 02 × Echo</span></figcaption><img src="pf/p07.jpg?v=3" alt="Portfolio page 7: Campaign — Model 02 × Echo" loading="lazy"></figure>
+      <figure class="pf-page" style="max-width:1440px"><figcaption class="mono"><span>08 / 18</span><span>Campaign — Pair</span></figcaption><img src="pf/p08.jpg?v=3" alt="Portfolio page 8: Campaign — Pair" loading="lazy"></figure>
+      <figure class="pf-page" style="max-width:860px"><figcaption class="mono"><span>09 / 18</span><span>Detail Page — No.05 Slit</span></figcaption><img src="pf/p09.jpg?v=2" alt="Portfolio page 9: Detail Page — No.05 Slit" loading="lazy"></figure>
+      <figure class="pf-page" style="max-width:860px"><figcaption class="mono"><span>10 / 18</span><span>Detail Page — No.06 Echo</span></figcaption><img src="pf/p10.jpg?v=3" alt="Portfolio page 10: Detail Page — No.06 Echo" loading="lazy"></figure>
+      <figure class="pf-page" style="max-width:1600px"><figcaption class="mono"><span>11 / 18</span><span>Main Banner — PC</span></figcaption><img src="pf/p11.jpg?v=2" alt="Portfolio page 11: Main Banner — PC" loading="lazy"></figure>
+      <figure class="pf-page" style="max-width:750px"><figcaption class="mono"><span>12 / 18</span><span>Main Banner — Mobile</span></figcaption><img src="pf/p12.jpg?v=2" alt="Portfolio page 12: Main Banner — Mobile" loading="lazy"></figure>
+      <figure class="pf-page" style="max-width:1080px"><figcaption class="mono"><span>13 / 18</span><span>SNS 01 — Teaser</span></figcaption><img src="pf/p13.jpg" alt="Portfolio page 13: SNS 01 — Teaser" loading="lazy"></figure>
+      <figure class="pf-page" style="max-width:1080px"><figcaption class="mono"><span>14 / 18</span><span>SNS 02 — Detail</span></figcaption><img src="pf/p14.jpg" alt="Portfolio page 14: SNS 02 — Detail" loading="lazy"></figure>
+      <figure class="pf-page" style="max-width:1080px"><figcaption class="mono"><span>15 / 18</span><span>SNS 03 — Model</span></figcaption><img src="pf/p15.jpg?v=2" alt="Portfolio page 15: SNS 03 — Model" loading="lazy"></figure>
+      <figure class="pf-page" style="max-width:1080px"><figcaption class="mono"><span>16 / 18</span><span>SNS 04 — Pair</span></figcaption><img src="pf/p16.jpg?v=2" alt="Portfolio page 16: SNS 04 — Pair" loading="lazy"></figure>
+      <figure class="pf-page" style="max-width:1600px"><figcaption class="mono"><span>17 / 18</span><span>AI Workflow</span></figcaption><img src="pf/p17.jpg?v=3" alt="Portfolio page 17: AI Workflow — 6 steps with Claude, Gemini and Google Flow" loading="lazy"></figure>
+      <figure class="pf-page" style="max-width:1600px"><figcaption class="mono"><span>18 / 18</span><span>Prompt System</span></figcaption><img src="pf/p18.jpg?v=1" alt="Portfolio page 18: Prompt System — prompt structure, consistency and iteration log" loading="lazy"></figure>
       </div>
     </div>
   </div>
@@ -663,7 +683,7 @@ footer a:hover { color: var(--bone); }
       <a class="brand" href="#top" aria-label="Back to top">
         <span class="wm" role="img" aria-label="HOLLOW HOUR"><span>H</span><svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="43" fill="none" stroke="currentColor" stroke-width="10"></circle></svg><span>L</span><span>L</span><svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="43" fill="none" stroke="currentColor" stroke-width="10"></circle></svg><span>W</span><span class="sp"></span><span>H</span><svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="43" fill="none" stroke="currentColor" stroke-width="10" stroke-dasharray="238 32.2" transform="rotate(-50 48 48)"></circle><circle cx="48" cy="48" r="5.5" fill="currentColor"></circle></svg><span>U</span><span>R</span></span>
       </a>
-      <p class="fine"><span class="wm wm-inline" role="img" aria-label="HOLLOW HOUR"><span>H</span><svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="43" fill="none" stroke="currentColor" stroke-width="10"></circle></svg><span>L</span><span>L</span><svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="43" fill="none" stroke="currentColor" stroke-width="10"></circle></svg><span>W</span><span class="sp"></span><span>H</span><svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="43" fill="none" stroke="currentColor" stroke-width="10" stroke-dasharray="238 32.2" transform="rotate(-50 48 48)"></circle><circle cx="48" cy="48" r="5.5" fill="currentColor"></circle></svg><span>U</span><span>R</span></span>는 AI 브랜딩 포트폴리오를 위해 만든 가상 브랜드입니다. 모델, 제품, 캠페인 이미지와 영상은 모두 AI로 생성했습니다.<br>Concept &amp; Design — 이상아</p>
+      <p class="fine"><span class="wm wm-inline" role="img" aria-label="HOLLOW HOUR"><span>H</span><svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="43" fill="none" stroke="currentColor" stroke-width="10"></circle></svg><span>L</span><span>L</span><svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="43" fill="none" stroke="currentColor" stroke-width="10"></circle></svg><span>W</span><span class="sp"></span><span>H</span><svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="43" fill="none" stroke="currentColor" stroke-width="10" stroke-dasharray="238 32.2" transform="rotate(-50 48 48)"></circle><circle cx="48" cy="48" r="5.5" fill="currentColor"></circle></svg><span>U</span><span>R</span></span>는 AI 브랜딩 포트폴리오를 위해 만든 가상 브랜드입니다. 모델, 제품, 캠페인 이미지와 영상은 모두 AI로 생성했습니다.<br>Concept &amp; Design — 이상아<br>Made with Claude · Gemini · Google Flow</p>
     </div>
     <div>
       <h3 class="mono">Shop</h3>
