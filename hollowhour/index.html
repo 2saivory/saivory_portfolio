@@ -41,6 +41,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--chrome); outlin
 .mono { font-family: var(--mono); font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; }
 .display { font-family: var(--display); font-stretch: 125%; font-weight: 300; letter-spacing: 0.02em; text-wrap: balance; }
 
+/* 가상 브랜드 안내 띠 */
+.notice { background: var(--bone); color: var(--void); font-size: 14px; font-weight: 400; line-height: 1.5; }
+.notice .wrap { display: flex; align-items: center; justify-content: space-between; gap: 2px 20px; padding-block: 7px; flex-wrap: wrap; }
+.notice p { margin: 0; }
+.notice a { text-underline-offset: 3px; padding-block: 2px; }
+
 /* header */
 .top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 10; background: color-mix(in srgb, var(--void) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line-dark); }
 .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 4px 24px; padding-block: 8px; flex-wrap: wrap; }
@@ -297,6 +303,7 @@ footer a:hover { color: var(--bone); }
 </script>
 <div class="scroll-progress" aria-hidden="true"></div>
 
+<div class="notice"><div class="wrap"><p>가상 브랜드 · 이상아의 개인 포트폴리오 작업입니다. 실제로 판매하지 않습니다.</p><a href="../">포트폴리오로 돌아가기</a></div></div>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="HOLLOW HOUR home">
